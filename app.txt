@@ -1,1 +1,1 @@
-Version initiale de l'application.
+Version initiale de l'application..Ajout de la fonctionnalité 1 depuis la branche feature1.
